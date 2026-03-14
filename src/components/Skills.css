@@ -1,0 +1,138 @@
+.skills-section {
+  position: relative;
+}
+
+.skills-container {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.category-title {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: var(--text-primary);
+}
+
+.skills-category.featured {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto 2rem;
+}
+
+.featured-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: nowrap;
+}
+
+.featured-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 2.5rem;
+  width: 250px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: var(--transition-normal);
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.featured-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--accent-blue);
+  box-shadow: 0 10px 30px rgba(0, 240, 255, 0.15);
+}
+
+.skill-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.skill-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.skill-glow {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  background: var(--accent-gradient);
+  bottom: -50px;
+  right: -50px;
+  filter: blur(50px);
+  opacity: 0.3;
+  transition: var(--transition-normal);
+}
+
+.featured-card:hover .skill-glow {
+  opacity: 0.8;
+  width: 150px;
+  height: 150px;
+}
+
+.other-skills-container {
+  display: flex;
+  gap: 3rem;
+  justify-content: center;
+}
+
+.skills-category {
+  flex: 1;
+  max-width: 500px;
+}
+
+.tags-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.skill-tag {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.6rem 1.2rem;
+  border-radius: 30px;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  transition: var(--transition-fast);
+  cursor: default;
+}
+
+.skill-tag:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text-primary);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.alt-tag {
+  background: transparent;
+  border-style: dashed;
+}
+
+.alt-tag:hover {
+  border-color: var(--accent-purple);
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .featured-grid {
+    flex-wrap: wrap;
+  }
+
+  .other-skills-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 4rem;
+  }
+}
